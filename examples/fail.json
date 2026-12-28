@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "rows": [
+    "A",
+    "B"
+  ],
+  "columns": [
+    "X",
+    "Y"
+  ],
+  "evidence": "complete",
+  "claims": {
+    "cells": [
+      {
+        "row": "A",
+        "column": "X",
+        "value": "2"
+      },
+      {
+        "row": "A",
+        "column": "Y",
+        "value": "2.5"
+      },
+      {
+        "row": "B",
+        "column": "X",
+        "value": "-3"
+      },
+      {
+        "row": "B",
+        "column": "Y",
+        "value": "4"
+      }
+    ],
+    "row_totals": [
+      {
+        "row": "A",
+        "value": "3.5"
+      },
+      {
+        "row": "B",
+        "value": "1"
+      }
+    ],
+    "column_totals": [
+      {
+        "column": "X",
+        "value": "-2"
+      },
+      {
+        "column": "Y",
+        "value": "6.5"
+      }
+    ],
+    "grand_total": "4.5"
+  }
+}

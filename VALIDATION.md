@@ -1,0 +1,2 @@
+# Validation
+Native Python stdlib CLI tests: 19/19 in a fresh root run, including 64 seeded independent Fraction oracles with matching and mutated claims (128 subprocess cases). Independent root Fraction reconciliation oracle: 40 random signed-decimal tables and 6 variants each (240 subprocess calls), exact repeated output. See evidence/claude_oracle.py and JSON; regenerate with `python3 evidence/claude_oracle.py .claude/skills/crosstab-reconciliation-audit/scripts/audit.py`. Explicit synthetic data only; no actual financial certification or live Claude Code invocation.

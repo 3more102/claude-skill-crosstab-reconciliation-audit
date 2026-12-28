@@ -1,0 +1,24 @@
+test_bad_csv_shape (test_cli.TestAudit.test_bad_csv_shape) ... ok
+test_bad_json (test_cli.TestAudit.test_bad_json) ... ok
+test_bad_numeric (test_cli.TestAudit.test_bad_numeric) ... ok
+test_cells_vs_grand_without_margins (test_cli.TestAudit.test_cells_vs_grand_without_margins) ... ok
+test_complete_missing_observations (test_cli.TestAudit.test_complete_missing_observations) ... ok
+test_duplicate_claim (test_cli.TestAudit.test_duplicate_claim) ... ok
+test_duplicates_categories (test_cli.TestAudit.test_duplicates_categories) ... ok
+test_exact_signed (test_cli.TestAudit.test_exact_signed) ... ok
+test_examples (test_cli.TestAudit.test_examples) ... ok
+test_incomplete_signed (test_cli.TestAudit.test_incomplete_signed) ... ok
+test_internal_conflict_incomplete (test_cli.TestAudit.test_internal_conflict_incomplete) ... ok
+test_invalid_paths (test_cli.TestAudit.test_invalid_paths) ... ok
+test_large_aggregate (test_cli.TestAudit.test_large_aggregate) ... ok
+test_missing_claim (test_cli.TestAudit.test_missing_claim) ... ok
+test_null_claim (test_cli.TestAudit.test_null_claim) ... ok
+test_oracle_seeded (test_cli.TestAudit.test_oracle_seeded) ... ok
+test_replacement_detected (test_cli.TestAudit.test_replacement_detected) ... ok
+test_rows_vs_columns_without_grand (test_cli.TestAudit.test_rows_vs_columns_without_grand) ... ok
+test_unknown_categories (test_cli.TestAudit.test_unknown_categories) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 4.248s
+
+OK

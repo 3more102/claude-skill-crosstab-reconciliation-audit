@@ -1,0 +1,130 @@
+{
+  "status": "FAIL",
+  "evidence": "complete",
+  "observation_count": 5,
+  "entries": [
+    {
+      "kind": "cell",
+      "key": [
+        "A",
+        "X"
+      ],
+      "status": "FAIL",
+      "code": "MISMATCH",
+      "claimed": "2",
+      "observed_partial_or_total": "1"
+    },
+    {
+      "kind": "cell",
+      "key": [
+        "A",
+        "Y"
+      ],
+      "status": "PASS",
+      "code": "MATCH",
+      "claimed": "2.5",
+      "observed_partial_or_total": "2.5"
+    },
+    {
+      "kind": "cell",
+      "key": [
+        "B",
+        "X"
+      ],
+      "status": "PASS",
+      "code": "MATCH",
+      "claimed": "-3",
+      "observed_partial_or_total": "-3"
+    },
+    {
+      "kind": "cell",
+      "key": [
+        "B",
+        "Y"
+      ],
+      "status": "PASS",
+      "code": "MATCH",
+      "claimed": "4",
+      "observed_partial_or_total": "4"
+    },
+    {
+      "kind": "row_total",
+      "key": [
+        "A"
+      ],
+      "status": "PASS",
+      "code": "MATCH",
+      "claimed": "3.5",
+      "observed_partial_or_total": "3.5"
+    },
+    {
+      "kind": "row_total",
+      "key": [
+        "B"
+      ],
+      "status": "PASS",
+      "code": "MATCH",
+      "claimed": "1",
+      "observed_partial_or_total": "1"
+    },
+    {
+      "kind": "column_total",
+      "key": [
+        "X"
+      ],
+      "status": "PASS",
+      "code": "MATCH",
+      "claimed": "-2",
+      "observed_partial_or_total": "-2"
+    },
+    {
+      "kind": "column_total",
+      "key": [
+        "Y"
+      ],
+      "status": "PASS",
+      "code": "MATCH",
+      "claimed": "6.5",
+      "observed_partial_or_total": "6.5"
+    },
+    {
+      "kind": "grand_total",
+      "key": [],
+      "status": "PASS",
+      "code": "MATCH",
+      "claimed": "4.5",
+      "observed_partial_or_total": "4.5"
+    }
+  ],
+  "findings": [
+    {
+      "kind": "row_total",
+      "key": [
+        "A"
+      ],
+      "status": "FAIL",
+      "code": "CLAIM_ARITHMETIC_MISMATCH",
+      "claimed": "3.5",
+      "sum_of_claims": "4.5"
+    },
+    {
+      "kind": "column_total",
+      "key": [
+        "X"
+      ],
+      "status": "FAIL",
+      "code": "CLAIM_ARITHMETIC_MISMATCH",
+      "claimed": "-2",
+      "sum_of_claims": "-1"
+    },
+    {
+      "kind": "grand_from_cells",
+      "key": [],
+      "status": "FAIL",
+      "code": "CLAIM_ARITHMETIC_MISMATCH",
+      "claimed": "4.5",
+      "sum_of_claims": "5.5"
+    }
+  ],
+  "observed_grand_total": "4.5"
+}
